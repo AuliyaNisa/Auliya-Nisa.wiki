@@ -7,8 +7,12 @@ Bentuk/dimensi merupakan atribut yang digunakan untuk mengembalikan tuple yang m
 
 Sintaks : `array_name.shape`
 
-`<pre>import numpy as np 
+<pre>import numpy as np 
 A = np.array([[1, 2, 3, 4],  
               [5, 6, 7, 8],  
               [9, 10, 11, 12]]) 
-print("Shape:", A.shape)<pre>`
+print("Shape:", A.shape)<pre>
+
+***
+
+2. Jumlah dimensi
