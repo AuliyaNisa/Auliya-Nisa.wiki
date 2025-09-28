@@ -4,9 +4,9 @@ Contoh :
 1. Jumlah dimensi 
 Sintaks : `array_name.shape`
 
-`import numpy as np 
+<pre> ```python import numpy as np 
 A = np.array([[1, 2, 3, 4],  
               [5, 6, 7, 8],  
               [9, 10, 11, 12]]) 
-print("Shape:", A.shape) `
+print("Shape:", A.shape) ``` </pre>
 
