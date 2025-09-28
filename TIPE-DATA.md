@@ -19,7 +19,7 @@ NumPy memiliki berbagai macam tipe data, yaitu :
 
 6. object merupakan tipe data yang tidak memiliki presisi 
 
-Ada beberapa sintaks yang berlaku, yaitu : 
+Ada dua sintaks yang berlaku, yaitu : 
 
 1. Menentukan tipe data 
 
