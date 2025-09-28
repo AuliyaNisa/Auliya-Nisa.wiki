@@ -13,6 +13,7 @@ A = np.array([[1, 2, 3, 4],
               [9, 10, 11, 12]]) 
 print("Shape:", A.shape)<pre>
 
+
 2. Jumlah dimensi
 
 Jumlah dimensi merupakan atribut yang mengembalikan integer yang menunjukkan berapa banyak sumbu array tersebut. 
@@ -24,6 +25,7 @@ A = np.array([[1, 2, 3, 4],
               [5, 6, 7, 8],  
               [9, 10, 11, 12]]) 
 print("Ndim:", A.ndim)    
+
 
 3. Jumlahh total elemen 
 
