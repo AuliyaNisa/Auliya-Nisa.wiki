@@ -27,10 +27,10 @@ Untuk memastikan semua elemen array memiliki tipe yang sama.
 
 Sintaks : `array_name.dtype`
 
-<prep>
+<pre>
 import numpy as np 
 A = np.array([100, 200, 300], dtype=np.int16) 
-</prep>
+</pre>
 
 Bagian `dtype=np.int16` digunakan untuk menetapkan setiap elemen pada array A merupakan integer 16-bit. 
 
@@ -40,18 +40,18 @@ Untuk melihat jenis data yang disimpan di array.
 
 Sintaks : `np.array(data,dtype=np.type)`
 
-<prep>
+<pre>
 import numpy as np 
 A = np.array([100, 200, 300], dtype=np.int16) 
 print("Array A:", A) 
 print("Tipe data A:", A.dtype)  
 B = np.array([1.5, 2.5]) 
 print("Tipe data B:", B.dtype) 
-</prep>
+</pre>
 
 Output : 
-<prep>
+<pre>
 Array A: [100 200 300]
 Tipe data A: int16
 Tipe data B: float64
-</prep>
+</pre>
