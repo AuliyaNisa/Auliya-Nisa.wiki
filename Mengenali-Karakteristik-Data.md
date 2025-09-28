@@ -17,7 +17,7 @@ print("Shape:", A.shape)
 
 Output : 
 <pre>
-(3,4)
+Shape: (3,4)
 </pre>
 
 2. Jumlah dimensi
@@ -37,7 +37,7 @@ print("Ndim:", A.ndim)
 Output : 
 
 <pre>
-2
+Ndim: 2
 </pre>
 
 3. Jumlah total elemen 
@@ -57,5 +57,5 @@ print("Size:", A.size)
 Output: 
 
 <pre>
-12
+Size: 12
 </pre>
