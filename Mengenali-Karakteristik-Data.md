@@ -14,27 +14,3 @@ A = np.array([[1, 2, 3, 4],
 print("Shape:", A.shape)<pre>
 
 
-2. Jumlah dimensi
-
-Jumlah dimensi merupakan atribut yang mengembalikan integer yang menunjukkan berapa banyak sumbu array tersebut. 
-
-Sintaks : `array_name.ndim`
-
-<pre>import numpy as np 
-A = np.array([[1, 2, 3, 4],  
-              [5, 6, 7, 8],  
-              [9, 10, 11, 12]]) 
-print("Ndim:", A.ndim)    
-
-
-3. Jumlahh total elemen 
-
-Jumlah total elemen merupakan atribut yang mengembalikan total elemen dalam array. 
-
-Sintaks : `array_name.size`
-
-<pre>import numpy as np 
-A = np.array([[1, 2, 3, 4],  
-              [5, 6, 7, 8],  
-              [9, 10, 11, 12]]) 
-print("Size:", A.size)<pre>
