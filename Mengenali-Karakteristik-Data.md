@@ -2,7 +2,7 @@ Karakteristik data dalam konteks NumPy array adalah metadata struktural yang mel
 
 Contoh : 
 1. Jumlah dimensi 
-Sintaks : array_name.shape
+Sintaks : `array_name.shape`
 
 `import numpy as np 
 A = np.array([[1, 2, 3, 4],  
