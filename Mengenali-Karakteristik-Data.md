@@ -1,6 +1,6 @@
 Karakteristik data dalam konteks NumPy array adalah metadata struktural yang melekat pada objek array, yang mendefinisikan bagaimana data diorganisir dalam memori. Karakteristik utama adalah dimensi array, yang sangat menentukan bagaimana operasi matematika akan dilakukan.  
 
-Contoh : 
+Contoh dari karakteristik data adalah sebagai berikut: 
 1. Bentuk/dimensi array
 
 Bentuk/dimensi merupakan atribut yang digunakan untuk mengembalikan tuple yang menunjukkan ukuran array di setiap dimensi.
